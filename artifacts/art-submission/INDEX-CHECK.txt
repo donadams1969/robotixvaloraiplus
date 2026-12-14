@@ -1,0 +1,51 @@
+Advances in Robotic Technology (ART) — index check
+Checked 13 December 2026. This note is not an index certificate.
+
+Journal page
+https://medwinpublishers.com/journals/art
+ISSN printed on the journal page: 2997-6197
+Impact factor printed on the journal page: 2.001
+Legacy page prints it as: IF : *2.001
+The asterisk is the publisher's mark. It was not confirmed in a Clarivate record.
+
+Submission link they sent
+https://medwinpublishers.com/submit?journal=art
+This opens the publisher's manuscript form with ART preselected. It is not an index record.
+
+DOAJ (official public API)
+https://doaj.org/api/search/journals/issn:2997-6197
+Result: total 0
+https://doaj.org/api/search/journals/Advances%20in%20Robotic%20Technology
+Result: total 0
+No DOAJ journal record was returned for this ISSN or this title.
+
+Scopus and Web of Science
+Not confirmed. Official places to check a reply against:
+https://www.scopus.com/sources
+https://mjl.clarivate.com
+
+Embase
+The publisher site says selected Medwin journals are indexed in Embase. That sentence does not name ART. Not confirmed for this journal.
+
+Crossref (identifier only, not an index)
+Resolved: 10.23880/art-16000107
+Container: Advances in Robotic Technology
+Publisher: Medwin Publishers
+ISSN in that record: 2997-6197
+Issued: 2024-01-19
+A resolved DOI does not confirm Scopus, Web of Science, DOAJ, or Embase.
+
+Not resolved when queried: 10.23880/art-16000123
+Crossref returned: Resource not found.
+
+Article-processing charge, two publisher pages, high-income research or review article
+https://medwinpublishers.com/journals/art/processing-fee — $1,999
+https://medwinpublishers.com/ART/author-fee.php — $1,949
+Both say the charge is after acceptance, not at submission. The two figures disagree.
+
+Mailbox
+The invitation was sent from marilyn.alice@medwinjournals.com
+The journal site used here is medwinpublishers.com
+Those two domains were not shown to be the same operator.
+
+Do not attach a manuscript until the official index URLs are in hand.

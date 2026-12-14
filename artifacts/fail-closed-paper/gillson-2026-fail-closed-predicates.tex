@@ -1,0 +1,550 @@
+\documentclass[12pt]{article}
+
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{setspace}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\doublespacing
+\setlength{\parindent}{0.5in}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\emergencystretch=2em
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small FAIL-CLOSED PREDICATES}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[L]{\small FAIL-CLOSED PREDICATES}%
+  \fancyhead[R]{\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+\newcommand{\lvlone}[1]{%
+  \par\vspace{\baselineskip}%
+  {\centering\bfseries #1\par}%
+  \vspace{0.5\baselineskip}%
+}
+\newcommand{\lvltwo}[1]{%
+  \par\vspace{\baselineskip}%
+  {\raggedright\bfseries #1\par}%
+  \nopagebreak\vspace{0.25\baselineskip}%
+}
+\newcommand{\lvlthree}[1]{%
+  \par\vspace{0.8\baselineskip}%
+  {\raggedright\bfseries\itshape #1\par}%
+  \nopagebreak%
+}
+
+\setcitestyle{aysep={,}}
+
+\title{A Fail-Closed Desk for Three Separated Predicates}
+\author{Donny Gillson}
+\date{}
+
+\begin{document}
+\thispagestyle{plain}
+
+\vspace*{1.2in}
+\begin{center}
+{\bfseries A Fail-Closed Desk for Three Separated Predicates:\\
+Product Reconstruction, a Taylor--Green Identity,\\
+and a Journal-Index Query\par}
+\vspace{0.8\baselineskip}
+Donny Gillson\par
+VALOR AI+\par
+San Francisco, California, United States
+\end{center}
+
+\vspace{\baselineskip}
+\noindent
+Author Note
+
+\noindent
+Donny Gillson, VALOR AI+, San Francisco, California, United States.
+ORCID iD: \url{https://orcid.org/0009-0007-0768-5486}.
+
+\noindent
+The author develops the VALOR AI+ reference desk used to run the predicates reported here.
+The desk is not a certified cryptographic module, a journal index, a factoring service, or a regularity proof.
+No funding was received for this manuscript.
+Correspondence concerning this article should be addressed to Donny Gillson, donny@18fu.ai.
+
+\noindent
+The manuscript follows the organization of the \emph{Publication Manual of the American Psychological Association} (7th ed.).
+The typeface is Latin Modern, not Times New Roman.
+
+\newpage
+\thispagestyle{plain}
+\begin{center}
+{\bfseries Abstract}
+\end{center}
+
+\noindent
+A single badge is often asked to stand for several different claims.
+This article reports a reference desk that refuses that collapse.
+Three predicates were executed on December 13, 2026, and a pass on one predicate was not allowed to promote another.
+First, given the registered integers \(N = 136{,}117{,}223{,}861\) and \(R = 1{,}427{,}977{,}200{,}400\), difference-of-squares reconstruction returned \(p = 104{,}729\) and \(q = 1{,}299{,}709\), with \(pq = N\).
+Trial division of \(N\) found the same factor after 52{,}365 candidate checks.
+Both factors were classified only as prime within a bounded search, not as generally certified primes.
+Second, the Taylor--Green closed form at \(U_0 = 1\), \(\nu = 0.0018\), and \(t = 10\) reproduced the registered row for velocity, energy, enstrophy, decay, and dissipation to the printed precision.
+That agreement is an identity under the stated formula.
+It is not a measured solver residual and not a proof of regularity for the Navier--Stokes equations.
+Third, a public Directory of Open Access Journals search for ISSN 2997-6197, and for the title \emph{Advances in Robotic Technology}, returned no journal record.
+One Crossref DOI for that journal resolved.
+Another DOI printed on the journal site did not.
+A publisher impact-factor figure and two disagreeing fee pages were left unpromoted.
+The only witness issued by the desk was the product match.
+
+\vspace{\baselineskip}
+\noindent
+\textit{Keywords:} fail-closed verification, integer reconstruction, Taylor--Green vortex, open-access indexing, witness promotion
+
+\newpage
+\thispagestyle{plain}
+\begin{center}
+{\bfseries A Fail-Closed Desk for Three Separated Predicates:\\
+Product Reconstruction, a Taylor--Green Identity,\\
+and a Journal-Index Query}
+\end{center}
+
+Claims travel in packs.
+A resolved identifier, a numerical identity, a publisher's impact-factor figure, and an invitation to submit a manuscript are different sentences.
+Readers, and sometimes authors, are offered one mark that is asked to cover all of them.
+The mark may be a badge on a web page, a seal on a certificate, or a line in an email that says a journal would be pleased to receive a file.
+None of those objects says which predicate was actually run.
+
+This article describes a small desk that keeps the predicates apart.
+The rule is fail-closed.
+A claim is promoted only when its own check returns the designated pass token.
+A pass on one row does not satisfy the next row.
+Rejection, absence, and an unqueried source all leave the row unpromoted.
+The desk does not convert a missing record into a finding of misconduct, and it does not convert a matching integer into a certificate the integers do not support.
+
+The immediate occasion for the third predicate was a solicitation.
+On December 8, 2026, a message from \texttt{marilyn.alice@medwinjournals.com} invited a manuscript for \emph{Advances in Robotic Technology}, and a later message pointed to a public submission form with that journal preselected.
+The journal page prints ISSN 2997-6197 and an impact factor of 2.001, with an asterisk on a legacy fee page.
+An invitation is not a review, and a form is not an index.
+The third predicate asks only whether an official index record can be retrieved.
+It does not ask whether the author should eventually submit somewhere else.
+
+\lvlone{Purpose and Non-Claims}
+
+The purpose was to run three predicates and to record what each one does, and does not, license a reader to say.
+
+The product predicate asks whether a supplied square ratio reconstructs two integers whose product is the registered \(N\).
+A pass means \(pq = N\) for those integers.
+It does not mean that a general factoring method has been demonstrated, and it does not apply to an RSA modulus of cryptographic size.
+The integer used here is 37 bits.
+
+The flow predicate asks whether a closed form, at one printed parameter triple, matches a registered row.
+A pass means the formula was evaluated correctly.
+It does not mean that a numerical solver was validated, and it does not bear on the regularity problem for the three-dimensional Navier--Stokes equations.
+
+The index predicate asks whether the Directory of Open Access Journals returns a journal record for a stated ISSN and title.
+A count of zero means that this query returned no record.
+It does not, by itself, describe Scopus, Web of Science, or Embase, because those sources were not queried through their own interfaces in this study.
+A logo on a publisher page was not treated as a substitute for the record.
+
+No human participants were involved.
+No clinical, housing, or legal records were used.
+The inputs are integers, one formula, and public registry queries.
+
+\lvlone{Method}
+
+\lvltwo{Separation Rule}
+
+Let each claim \(C\) have a predicate \(P_C\) that returns either a designated pass token or a refusal.
+Promotion copies a witness onto \(C\) only when \(P_C\) returns its own pass token.
+The witness names the token and the values that were checked.
+A later claim \(D\) remains absent until \(P_D\) is run.
+External execution was left off: the desk records a local witness and does not represent that witness as a broadcast, a payment, or an acceptance decision.
+
+The hash used to stamp a canonical claim string is SHA-256, as specified by the Secure Hash Standard \citep{nist2015}.
+Use of that function is not a validation of a cryptographic module under the Federal Information Processing Standards program.
+No module certificate was sought, and none is claimed.
+
+\lvltwo{Product Reconstruction}
+
+Let \(N\) and \(R\) be integers with \(N > 1\) and \(R \geq 0\).
+Write \(\operatorname{isqrt}(n)\) for the greatest integer \(s \geq 0\) such that \(s^2 \leq n\).
+The reconstruction proceeds only when every gate below holds.
+If any gate fails, the predicate returns a refusal and does not emit factors.
+
+\begin{enumerate}
+\item Compute \(s = \operatorname{isqrt}(R)\). Require \(s^2 = R\). Otherwise refuse with \texttt{RATIO\_NOT\_SQUARE}.
+\item Compute \(\Delta = 4N + R\) and \(d = \operatorname{isqrt}(\Delta)\). Require \(d^2 = \Delta\). Otherwise refuse with \texttt{DISCRIMINANT\_NOT\_SQUARE}.
+\item Require \(d \equiv s \pmod{2}\). Otherwise refuse with \texttt{PARITY}.
+\item Set \(p = (d - s)/2\) and \(q = (d + s)/2\). Require \(p > 1\), \(q > 1\), and \(p \neq q\). Otherwise refuse with \texttt{TRIVIAL}.
+\item Require \(pq = N\). Otherwise refuse with \texttt{PRODUCT\_MISMATCH}.
+\end{enumerate}
+
+The pass token is \texttt{PRODUCT\_MATCH}.
+The registered inputs were
+\begin{equation}
+N = 136{,}117{,}223{,}861, \qquad R = 1{,}427{,}977{,}200{,}400.
+\end{equation}
+These integers are the worked example carried by the reference implementation.
+They are stated here in full so that the arithmetic can be repeated without the program.
+The square-root steps use exact integer arithmetic.
+They do not use floating-point approximation.
+
+\lvltwo{Trial Division and a Bounded Prime Label}
+
+Trial division was a second look at the same \(N\), not a second meaning of the product match.
+Candidates were the integer 2 and then the odd integers from 3 through \(\operatorname{isqrt}(N)\), with a budget of 200{,}000 candidates and a refusal if \(N\) exceeded 40 bits.
+\(N\) is 37 bits, so the bit gate did not fire.
+The search stopped at the first divisor.
+
+Each factor was then labeled by a bounded search of its own.
+An odd integer no wider than 64 bits was labeled \texttt{PRIME\_BOUNDED} only when no odd divisor from 3 through its integer square root divided it.
+That label means the search finished inside the bound.
+It is not a general primality certificate, and it was not promoted as one.
+
+\lvltwo{A Contraction Used Only as a Trace}
+
+A separate integer recurrence was run so that a trace could not be mistaken for the product witness.
+With \(x_0 = 1{,}048{,}576\) and \(A = 65{,}537\),
+\begin{equation}
+x_{n+1} = \left\lfloor \frac{x_n + A}{256} \right\rfloor.
+\end{equation}
+Forty-two steps were taken.
+The predicate of interest for this trace is whether the state has become fixed, \(x_{41} = x_{42}\), and what that fixed value is.
+The trace was not eligible for the product witness.
+
+\lvltwo{Taylor--Green Identity}
+
+The flow row uses the Taylor--Green closed form \citep{taylor1937} at a single parameter triple, not a discretized solver.
+With amplitude \(U_0\), viscosity \(\nu\), and time \(t\),
+\begin{align}
+U(t) &= U_0 \exp(-2\nu t), \\
+E(t) &= U(t)^2 / 4, \\
+Z(t) &= U(t)^2 / 2, \\
+\text{decay} &= -2\nu Z(t), \\
+\text{dissipation} &= 2\nu Z(t).
+\end{align}
+The registered parameters were \(U_0 = 1\), \(\nu = 0.0018\), and \(t = 10\).
+The registered comparison row, printed to the digits stored with the example, was
+\(U = 0.9646402935\), \(E = 0.232632724\), \(Z = 0.4652654479\), and decay \(= -0.0016749556\), with dissipation equal to the absolute value of decay.
+Agreement was assessed by direct subtraction from a double-precision evaluation of Equations 3 through 7.
+The residual of the identity \(\text{dissipation} + \text{decay} = 0\) is zero by algebra under these definitions.
+A zero of that kind is not a measured residual from a Navier--Stokes code.
+
+\lvltwo{Identifier Queries}
+
+The same day I queried the public Directory of Open Access Journals application interface \citep{doaj2026}.
+One query used the ISSN 2997-6197.
+The other queried the journal title \emph{Advances in Robotic Technology}.
+The pass token for an index claim would have been a returned journal record whose ISSN and title matched the claim.
+A total of zero is a refusal of that claim.
+It is not, by itself, a statement about any index that was not queried.
+
+The same day I queried the Crossref REST application interface \citep{crossref2026} for two digital object identifiers printed in connection with \emph{Advances in Robotic Technology}.
+The pass token for an identifier claim is a returned work whose title, container, publisher, and ISSN can be read from the record.
+A response of ``Resource not found'' is a refusal.
+A resolved record was not used as evidence for the scientific claims in the deposited abstract.
+The deposited work examined here reports a reference-count of zero in its Crossref metadata.
+That count describes the metadata deposit.
+I did not treat it as a finding that no literature exists on fifth-generation wireless networks.
+
+Two publisher fee pages were read and not promoted \citep{medwin2026a,medwin2026b}.
+A fee printed on a web page is a statement by the publisher.
+Where two official pages of the same publisher disagree, neither figure was selected as the witnessed charge.
+Scopus Sources and the Web of Science Master Journal List were not queried in this study.
+Any claim that names those indexes remains unpromoted.
+The mailbox domain \texttt{medwinjournals.com} and the site domain \texttt{medwinpublishers.com} were not shown, by these queries, to be the same operator.
+
+\lvlone{Results}
+
+\lvltwo{Product Match}
+
+Reconstruction returned \texttt{PRODUCT\_MATCH}.
+Table 1 lists every integer the gates produced.
+The square checks hold exactly: \(1{,}194{,}980^2 = R\) and \(1{,}404{,}438^2 = \Delta\).
+The parity gate holds.
+The factors are \(p = 104{,}729\) and \(q = 1{,}299{,}709\), and their product equals \(N\).
+
+\begin{table}[ht]
+\centering
+\caption{Integer Reconstruction of the Registered Example}
+\label{tab:product}
+\begin{tabular}{@{}lc@{}}
+\toprule
+Quantity & Value \\
+\midrule
+\(N\) & 136,117,223,861 \\
+\(R\) & 1,427,977,200,400 \\
+\(s = \sqrt{R}\) & 1,194,980 \\
+\(\Delta = 4N + R\) & 1,972,446,095,844 \\
+\(d = \sqrt{\Delta}\) & 1,404,438 \\
+\(p = (d - s)/2\) & 104,729 \\
+\(q = (d + s)/2\) & 1,299,709 \\
+\(pq\) & 136,117,223,861 \\
+Token & \texttt{PRODUCT\_MATCH} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent
+Trial division of \(N\) stopped at the same smaller factor after 52{,}365 candidate checks.
+The cofactor was \(1{,}299{,}709\).
+The bounded search labeled both \(104{,}729\) and \(1{,}299{,}709\) as \texttt{PRIME\_BOUNDED}.
+That label was not copied onto the product witness.
+The product witness says only that the product matches.
+
+The recurrence reached a fixed point.
+From Step 41 onward the state was 257, so \(x_{41} = x_{42} = 257\).
+The trace confirms the arithmetic of Equation 2 under the stated start values.
+It was not promoted.
+
+\lvltwo{Flow Identity}
+
+Table 2 compares the double-precision evaluation with the registered row.
+Each absolute difference is smaller than \(5 \times 10^{-10}\), which is inside the last printed digit of the registered row.
+Decay and dissipation sum to zero in the computed values.
+The flow token is agreement with the printed row under Equations 3 through 7.
+It was not promoted into the product witness, and it was not described as a solver result.
+
+\begin{table}[ht]
+\centering
+\caption{Taylor--Green Evaluation Against the Registered Row}
+\label{tab:flow}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & Computed & Registered row \\
+\midrule
+\(U\) & 0.9646402935 & 0.9646402935 \\
+\(E\) & 0.2326327240 & 0.232632724 \\
+\(Z\) & 0.4652654479 & 0.4652654479 \\
+Decay & \(-0.0016749556\) & \(-0.0016749556\) \\
+Dissipation & 0.0016749556 & 0.0016749556 \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5\baselineskip}
+\begin{minipage}{0.92\linewidth}
+\footnotesize
+\textit{Note.} Parameters were \(U_0 = 1\), \(\nu = 0.0018\), and \(t = 10\).
+Computed values are shown to 10 digits after the decimal point.
+The registered energy was stored to nine digits.
+\end{minipage}
+\end{table}
+
+\lvltwo{Index and Identifier Queries}
+
+Table 3 states the queries and the tokens.
+The Directory of Open Access Journals returned \texttt{"total": 0} for the ISSN and \texttt{"total": 0} for the title search.
+No journal record was available to match.
+
+Crossref returned a work for \texttt{10.23880/art-16000107}.
+The record names the container \emph{Advances in Robotic Technology}, the publisher Medwin Publishers, the ISSN 2997-6197 as both the electronic and the print value, the issue date January 19, 2024, volume 2, issue 1, pages 1--7, and a Creative Commons Attribution 4.0 license.
+The author fields are deposited as ``Rahul Jain,'' ``Dixit SK,'' and ``Patel H.''
+The title in the record is ``Impact of 5G Wireless Technologies on Cloud Computing and Internet of Things (IOT).''
+The metadata \texttt{reference-count} is 0.
+Those fields lock a citation string.
+They do not lock the abstract's claims about wireless networks, and they do not lock an index.
+
+Crossref returned ``Resource not found'' for \texttt{10.23880/art-16000123}, the identifier printed on the journal site for a February 2026 consensus article.
+That identifier stays unresolved.
+The current journal fee page lists \$1{,}999 for a research or review article by a corresponding author in a high-income country.
+An older fee page on the same publisher's site lists \$1{,}949 for that cell.
+Both pages say that the charge follows acceptance rather than submission.
+Neither figure was witnessed.
+
+\begin{table}[ht]
+\centering
+\caption{Identifier and Index Queries on December 13, 2026}
+\label{tab:index}
+\begin{tabular}{@{}p{0.42\linewidth}p{0.28\linewidth}p{0.20\linewidth}@{}}
+\toprule
+Query & Result & Token \\
+\midrule
+DOAJ, ISSN 2997-6197 & \texttt{total = 0} & No record \\
+DOAJ, journal title & \texttt{total = 0} & No record \\
+Crossref \texttt{10.23880/art-16000107} & Work returned & Identifier resolved \\
+Crossref \texttt{10.23880/art-16000123} & Resource not found & Unresolved \\
+Publisher impact factor 2.001 & Printed on the journal page & Unpromoted \\
+High-income research fee & \$1,999 and \$1,949 & Unpromoted \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\lvltwo{What Was Witnessed}
+
+The desk issued one witness.
+The witness covers the product row: \(p = 104{,}729\), \(q = 1{,}299{,}709\), and the token \texttt{PRODUCT\_MATCH}.
+The flow agreement, the fixed point at 257, the resolved DOI, and the fee figures were not copied onto that witness.
+The absent DOAJ record was not converted into a witness of a different kind.
+No predicate returned a token that says the journal is indexed, that a manuscript was accepted, or that an article-processing charge is the amount a particular author would be billed.
+
+\lvlone{Discussion}
+
+The three results are easy to overwrite with a single sentence, and that sentence would be false.
+It is true that a 37-bit product reconstructed.
+It is true that a closed-form vortex row matched its registered digits.
+It is true that one DOI resolved and that DOAJ returned no record for the ISSN.
+These are three sentences.
+A certificate that merged them would say more than any predicate returned.
+
+The product result is the ordinary algebra of a supplied square.
+Someone who already knows a square ratio \(R = (q - p)^2\) can recover the factors of \(N = pq\) by the steps in the Method section.
+Supplying \(R\) is part of the input.
+The predicate does not search for \(R\).
+Calling the pass a break of a cryptosystem would add a claim the gates do not contain.
+The same restraint applies to the prime label.
+\texttt{PRIME\_BOUNDED} records that a finite loop found no divisor.
+A reader who wants a general certificate needs a different predicate, and this desk does not provide one.
+
+The flow result is similarly narrow.
+\citet{taylor1937} gave an exact field that decays by a known exponential.
+Evaluating that field at one \((U_0, \nu, t)\) checks the evaluation.
+The identity that decay and dissipation cancel is built into Equations 6 and 7.
+A diagram of the field, or a certificate drawn around the product witness, would not become a regularity proof by being placed next to this row.
+The desk therefore leaves the flow row unpromoted even though the digits agree.
+
+The index result is the one that bears on the solicitation.
+A journal page can print ``indexed in,'' leave the list unnamed, and add that selected journals of the publisher are in Embase.
+Those are publisher sentences.
+The query that can be repeated from this article is the DOAJ search, and that search returned no record.
+The honest report is ``no record returned on this date from this interface.''
+It is not a global finding that no index exists, because Scopus and Web of Science were not opened.
+It is also not a finding about the quality of every article the publisher has deposited.
+The resolved DOI shows that at least one work record is in Crossref, with the ISSN the journal prints.
+Crossref stores what the publisher deposited.
+It does not review the article, and a reference-count of zero in the metadata is not a substitute for reading a paper.
+
+The fee disagreement is enough to refuse a witnessed price.
+An author in the United States would be classified, on the publisher's own statement of method, under the World Bank high-income column.
+The two pages do not give that column the same research-article amount.
+Until the publisher states which page governs, the amount is not a fact a desk can stamp.
+A waiver rule that must be invoked before review, rather than after acceptance, is a further condition an author would need in writing.
+This study did not request a waiver and did not submit a manuscript.
+
+The practical consequence is small and exact.
+I will not attach a manuscript to the invitation, and I will not upload one through the preselected form, while the index claim lacks an official record URL and the charge lacks a single figure.
+That is a decision about this desk's predicates.
+It is not a substitute for the judgment of an editor at a journal whose indexes can be opened and read.
+
+\lvlone{Limitations}
+
+The product example is one pair of integers.
+Nothing in the results estimates how the same gates behave on other inputs, except that the gates are defined to refuse when a square check, a parity check, or the product check fails.
+The flow comparison uses binary floating point for a formula that is exact in real arithmetic.
+Agreement to the printed digits is the claim.
+A tighter interval arithmetic was not run.
+The recurrence was not interpreted.
+The fixed value 257 is a result of the stated map, not a constant with an external meaning in this article.
+
+The index queries are a snapshot.
+DOAJ can add or remove a record after December 13, 2026.
+A later search that returns a record would change the token, and the present article would then be a report of the earlier query, not a permanent description of the journal.
+Scopus, Web of Science, and Embase were out of scope.
+A complete index audit would query each claimed source at its own official list and would record the coverage years, not only a Boolean.
+
+Author strings in the resolved Crossref record are stored in a form that does not separate given name from family name in the usual way.
+The citation in this article follows the deposited strings.
+It should not be cleaned into a guessed Western name order.
+
+The desk was written and operated by the author who is reporting it.
+That interest is disclosed above.
+The arithmetic does not depend on it, because the integers and the formula are in the tables.
+The registry queries depend on the public interfaces remaining available at the cited URLs.
+
+\lvlone{Conclusion}
+
+A product match, a closed-form identity, and an index query answer different questions.
+On December 13, 2026, the product predicate returned \texttt{PRODUCT\_MATCH} for \(p = 104{,}729\) and \(q = 1{,}299{,}709\).
+The Taylor--Green evaluation agreed with the registered row at the stated parameters and was not promoted.
+DOAJ returned no journal record for ISSN 2997-6197.
+One DOI resolved at Crossref, one printed DOI did not, and two fee pages disagreed.
+The witness covers the product row only.
+An invitation to submit a manuscript did not change any token.
+
+\newpage
+\thispagestyle{plain}
+\begin{center}
+{\bfseries References}
+\end{center}
+
+\setlength{\bibhang}{0.5in}
+\begin{thebibliography}{9}
+
+\bibitem[American Psychological Association(2020)]{apa2020}
+American Psychological Association. (2020).
+\emph{Publication manual of the American Psychological Association} (7th ed.).
+\url{https://doi.org/10.1037/0000165-000}
+
+\bibitem[Crossref(2026)]{crossref2026}
+Crossref. (2026).
+\emph{REST API} [Data set].
+\url{https://api.crossref.org}
+Works queried: \url{https://api.crossref.org/works/10.23880/art-16000107}
+and \url{https://api.crossref.org/works/10.23880/art-16000123}
+
+\bibitem[Directory of Open Access Journals(2026)]{doaj2026}
+Directory of Open Access Journals. (2026).
+\emph{Search journals} [Data set].
+\url{https://doaj.org/api/search/journals/issn:2997-6197}
+
+\bibitem[Jain et~al.(2024)]{jain2024}
+Rahul Jain, Dixit SK, \& Patel H. (2024).
+Impact of 5G wireless technologies on cloud computing and Internet of Things (IOT).
+\emph{Advances in Robotic Technology, 2}(1), 1--7.
+\url{https://doi.org/10.23880/art-16000107}
+
+\bibitem[Medwin Publishers(2026a)]{medwin2026a}
+Medwin Publishers. (2026a).
+\emph{Advances in Robotic Technology processing fee}.
+\url{https://medwinpublishers.com/journals/art/processing-fee}
+
+\bibitem[Medwin Publishers(2026b)]{medwin2026b}
+Medwin Publishers. (2026b).
+\emph{Processing fee}.
+\url{https://medwinpublishers.com/ART/author-fee.php}
+
+\bibitem[National Institute of Standards and Technology(2015)]{nist2015}
+National Institute of Standards and Technology. (2015).
+\emph{Secure hash standard (FIPS PUB 180-4)}.
+U.S. Department of Commerce.
+\url{https://doi.org/10.6028/NIST.FIPS.180-4}
+
+\bibitem[Taylor \& Green(1937)]{taylor1937}
+Taylor, G. I., \& Green, A. E. (1937).
+Mechanism of the production of small eddies from large ones.
+\emph{Proceedings of the Royal Society of London. Series A, Mathematical and Physical Sciences, 158}(895), 499--521.
+\url{https://doi.org/10.1098/rspa.1937.0036}
+
+\bibitem[Wilson(1927)]{wilson1927}
+Wilson, E. B. (1927).
+Probable inference, the law of succession, and statistical inference.
+\emph{Journal of the American Statistical Association, 22}(158), 209--212.
+\url{https://doi.org/10.1080/01621459.1927.10502953}
+
+\end{thebibliography}
+
+\newpage
+\thispagestyle{plain}
+\begin{center}
+{\bfseries Appendix}\\[0.5\baselineskip]
+{\bfseries A Numerical Illustration That Is Not a Sample}
+\end{center}
+
+The Wilson score interval \citep{wilson1927} is available in the reference desk.
+It was not part of the three predicates, and it is not a result about any observed sample.
+For a hypothetical 90 successes in 100 trials, using \(z = 1.959963984540054\), the interval returned by the desk was
+\begin{equation}
+[0.8256343385,\ 0.9447708629].
+\end{equation}
+Rounded to three decimals, that interval is \([0.826, 0.945]\).
+No experiment produced the counts 90 and 100.
+The interval is printed so that a later reader does not inherit those counts as data.
+The illustration was not witnessed.
+
+\end{document}

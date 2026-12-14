@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Scrollkeeper Codex",
+      "hasCanvas": false,
+      "bodyTextLen": 1908,
+      "bodyTextHash": "0cea049825162c0032e284df46b3f157aff03d8f1a9e557b8bb5ae9d09847794",
+      "bodyTextPrefix": "S VALOR AI+ · SCROLLKEEPER Codex companion FAIL CLOSED Codex Ari",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Scrollkeeper Codex",
+      "hasCanvas": false,
+      "bodyTextLen": 1858,
+      "bodyTextHash": "4cd01581d21249483917792c6afd8796302ec3189a64c825f40116b645821f65",
+      "bodyTextPrefix": "S VALOR AI+ · SCROLLKEEPER Codex companion FAIL CLOSED Codex Ari",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
